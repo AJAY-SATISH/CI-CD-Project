@@ -6,7 +6,7 @@
 [![Latest Documentation](https://img.shields.io/badge/docs-latest-brightgreen)](https://alexmalins.github.io/github-actions-cicd-example)
 
 
-# Example repo: using GitHub Actions for CI/CD  for a Python project
+
 
 This is a minimal repo demonstrating the use of GitHub Actions for Continuous
 Integration (CI) & Continous Deployment (CD) for a Python project.
